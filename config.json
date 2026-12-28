@@ -1,0 +1,66 @@
+{
+  "brand": {
+    "name": "TOPBOS",
+    "tagline": "Chip Store 24/7",
+    "logo": "assets/images/logo-topbos.svg",
+    "logoSmall": "assets/images/logo-topbos-sm.svg",
+    "favicon": "assets/images/favicon.svg"
+  },
+  "whatsapp": {
+    "number": "6281234567890",
+    "display": "0812-3456-7890",
+    "csText": "Halo Admin TOPBOS, saya ingin bertanya seputar Top Up / Transaksi.",
+    "bongkarText": "Halo Admin TOPBOS, saya ingin konfirmasi Bongkar Chip.",
+    "floatText": "Halo Admin TOPBOS, saya butuh bantuan transaksi."
+  },
+  "storageKeys": {
+    "transactions": "topbos_unified_transactions_v1",
+    "directory": "topbos_player_directory_v1"
+  },
+  "games": {
+    "royal-dream": {
+      "key": "royal-dream",
+      "name": "Royal Dream",
+      "subtitle": "Koin Emas Royal Dream",
+      "ratePerB": 62000,
+      "targetId": "889900112",
+      "targetNick": "TOPBOS_VAULT_RD",
+      "icon": "assets/images/badge-royal-dream.svg",
+      "cover": "assets/images/game-royal-dream.svg",
+      "sold": "Terjual 1rb+"
+    },
+    "higgs-domino": {
+      "key": "higgs-domino",
+      "name": "Higgs Domino",
+      "subtitle": "Kartu & Koin Higgs Domino",
+      "ratePerB": 60000,
+      "targetId": "776655443",
+      "targetNick": "TOPBOS_VAULT_HD",
+      "icon": "assets/images/badge-higgs-domino.svg",
+      "cover": "assets/images/game-higgs-domino.svg",
+      "sold": "Terjual 3rb+"
+    }
+  },
+  "paymentMethods": [
+    { "id": "QRIS", "name": "QRIS All Payment", "sub": "Scan semua e-wallet & bank" },
+    { "id": "DANA", "name": "DANA", "sub": "Verifikasi instan" },
+    { "id": "OVO", "name": "OVO", "sub": "Verifikasi instan" },
+    { "id": "GoPay", "name": "GoPay", "sub": "Verifikasi instan" },
+    { "id": "ShopeePay", "name": "ShopeePay", "sub": "Verifikasi instan" },
+    { "id": "BCA", "name": "Transfer Bank", "sub": "BCA / BRI / Mandiri" }
+  ],
+  "bongkar": {
+    "chipPresets": [1, 2, 5, 10, 20, 50, 100],
+    "payoutMethods": ["DANA", "OVO", "GoPay", "ShopeePay", "BCA", "BRI", "Mandiri", "BNI"]
+  },
+  "knownPlayers": {
+    "12345678": { "nick": "SultanTopbos_88", "vip": "VIP 6", "level": 48 },
+    "88888888": { "nick": "RajaHoki_ID", "vip": "VIP 8", "level": 65 },
+    "7777777": { "nick": "BosChip_77", "vip": "VIP 5", "level": 39 },
+    "11223344": { "nick": "DewiJackpot99", "vip": "VIP 4", "level": 32 },
+    "99887766": { "nick": "KingDomino_Pro", "vip": "VIP 7", "level": 54 },
+    "55667788": { "nick": "TopbosMaster_01", "vip": "VIP 5", "level": 41 }
+  },
+  "nickPrefixes": ["Sultan", "Raja", "Bos", "Master", "King", "Queen", "Dewi", "Pangeran", "Jagoan", "Hoki", "Juragan", "Bintang", "Naga", "Garuda", "Kaisar", "Sakti"],
+  "nickSuffixes": ["Chip", "Koin", "Jackpot", "Royal", "Domino", "Pro", "ID", "VIP", "Nusantara", "Indo", "Lucky", "Gold", "Ace", "Top", "X", "Prime"]
+}
