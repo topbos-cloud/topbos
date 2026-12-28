@@ -1,6 +1,0 @@
-<svg width="56" height="56" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="48" height="48" rx="12" fill="#0B1120"/>
-  <rect x="1.5" y="1.5" width="45" height="45" rx="10.5" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5"/>
-  <circle cx="24" cy="24" r="15" fill="#F59E0B" fill-opacity="0.16" stroke="#FDE68A" stroke-width="1.5"/>
-  <text x="24" y="27.5" text-anchor="middle" font-family="Space Grotesk, system-ui, sans-serif" font-weight="700" font-size="10.5" fill="#FDE68A">RD</text>
-</svg>
